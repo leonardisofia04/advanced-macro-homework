@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+sequence-jacobian
+numba
