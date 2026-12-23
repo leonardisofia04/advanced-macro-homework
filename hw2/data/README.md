@@ -1,0 +1,1 @@
+Place compustat_clean.csv here. The data are licensed (Compustat via WRDS) and not included in this repository.

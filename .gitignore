@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+CLAUDE.md
+hw2/assignment/
+hw2/data/*.csv
+hw2/code/*.ipynb
+hw2/code/*.html
+hw2/code/*.pdf
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
